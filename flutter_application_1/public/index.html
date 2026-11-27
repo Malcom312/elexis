@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Descargar E-LEXIS</title>
+  <meta name="description" content="Descarga E-LEXIS, aplicación de apoyo para el diagnóstico lecto-escrito en educación infantil.">
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #2a5244;
+      --mint: #d6efe8;
+      --orange: #e07240;
+      --ink: #243530;
+      --muted: #4f635c;
+      --paper: #f7fcfa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Nunito, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 12% 8%, #fff7ea 0, transparent 34%),
+        radial-gradient(circle at 90% 0%, #d6efe8 0, transparent 42%),
+        var(--paper);
+    }
+
+    main {
+      width: min(440px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 36px 0 48px;
+    }
+
+    .logo {
+      display: block;
+      width: min(280px, 78%);
+      margin: 0 auto 8px;
+      border-radius: 28px;
+    }
+
+    h1 {
+      margin: 18px 0 8px;
+      text-align: center;
+      font-size: 1.55rem;
+      line-height: 1.25;
+      color: var(--green);
+    }
+
+    .lead {
+      margin: 0 0 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.45;
+    }
+
+    .download {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--orange);
+      color: white;
+      font-weight: 800;
+      font-size: 1.15rem;
+      padding: 16px 20px;
+      border-radius: 16px;
+      box-shadow: 0 10px 24px rgba(224, 114, 64, 0.28);
+    }
+
+    .download:hover { filter: brightness(1.05); }
+    .download:active { transform: translateY(1px); }
+
+    .meta {
+      margin: 14px 0 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    ol {
+      margin: 28px 0 0;
+      padding: 20px 20px 20px 40px;
+      background: white;
+      border: 1px solid #dceae5;
+      border-radius: 20px;
+      line-height: 1.45;
+    }
+
+    li + li { margin-top: 10px; }
+
+    .note {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+
+    .note a { color: var(--green); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="logo.png" alt="E-LEXIS, aprendiendo a trazar el futuro">
+    <h1>Descarga la aplicación</h1>
+    <p class="lead">Apoyo para el diagnóstico lecto-escrito en educación infantil. Instálala en un celular Android.</p>
+    <a class="download" href="elexis.apk" download="E-LEXIS.apk">Descargar E-LEXIS</a>
+    <p class="meta">Versión 1.0.0 · Android</p>
+    <ol>
+      <li>Abre esta página desde el celular.</li>
+      <li>Toca <strong>Descargar E-LEXIS</strong> y espera a que termine.</li>
+      <li>Abre el archivo descargado. Si Android lo pide, permite instalar desde esta fuente.</li>
+      <li>Confirma la instalación y abre E-LEXIS.</li>
+    </ol>
+    <p class="note">El botón de arriba sirve en casi todos los celulares actuales. Si Android dice que el archivo no es compatible, <a href="elexis-32.apk" download="E-LEXIS-32.apk">descarga la versión para celulares antiguos</a>.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,209 @@
+{
+  "n": 167,
+  "ia_accuracy": 0.5449101796407185,
+  "mixed_accuracy": 0.7724550898203593,
+  "rule_hit": 114,
+  "rule_accuracy_when_hit": 0.9649122807017544,
+  "samples": [
+    {
+      "true": "OMISION",
+      "ocr": "taa",
+      "ia": "OMISION",
+      "regla": "CONTAMINACION",
+      "mixed": "CONTAMINACION",
+      "source": "REGLAS"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "libo",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "pao",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "gto",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "lor",
+      "ia": "OMISION",
+      "regla": null,
+      "mixed": "OMISION",
+      "source": "IA_BAJA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "esa",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "mea",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "man",
+      "ia": "OMISION",
+      "regla": null,
+      "mixed": "OMISION",
+      "source": "IA_BAJA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "nio",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "libr",
+      "ia": "CONTAMINACION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "taz",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "ato",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "mno",
+      "ia": "OMISION",
+      "regla": null,
+      "mixed": "OMISION",
+      "source": "IA_BAJA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "nig",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "sill",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "aza",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "so",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "ina",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "sila",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "pero",
+      "ia": "OMISION",
+      "regla": null,
+      "mixed": "OMISION",
+      "source": "IA_BAJA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "erro",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "for",
+      "ia": "OMISION",
+      "regla": null,
+      "mixed": "OMISION",
+      "source": "IA_BAJA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "perr",
+      "ia": "OMISION",
+      "regla": null,
+      "mixed": "OMISION",
+      "source": "IA_BAJA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "no",
+      "ia": "OMISION",
+      "regla": "OMISION",
+      "mixed": "OMISION",
+      "source": "REGLAS+IA"
+    },
+    {
+      "true": "OMISION",
+      "ocr": "sl",
+      "ia": "OMISION",
+      "regla": null,
+      "mixed": "OMISION",
+      "source": "IA"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+tensorflow>=2.15,<2.20
+pillow>=10.0
+pillow-heif>=0.16
+scikit-learn>=1.3
+numpy>=1.24
+pytesseract>=0.3.10
+    

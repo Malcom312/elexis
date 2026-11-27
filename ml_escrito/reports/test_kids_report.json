@@ -1,0 +1,77 @@
+{
+  "labels": [
+    "OMISION",
+    "CONTAMINACION",
+    "DISGREGACION",
+    "SOLDADURA"
+  ],
+  "metrics": {
+    "n": 132,
+    "accuracy": 0.5909090909090909,
+    "report": {
+      "OMISION": {
+        "precision": 0.5454545454545454,
+        "recall": 0.5,
+        "f1-score": 0.5217391304347826,
+        "support": 24.0
+      },
+      "CONTAMINACION": {
+        "precision": 0.52,
+        "recall": 0.7027027027027027,
+        "f1-score": 0.5977011494252874,
+        "support": 37.0
+      },
+      "DISGREGACION": {
+        "precision": 0.6571428571428571,
+        "recall": 0.6216216216216216,
+        "f1-score": 0.6388888888888888,
+        "support": 37.0
+      },
+      "SOLDADURA": {
+        "precision": 0.68,
+        "recall": 0.5,
+        "f1-score": 0.576271186440678,
+        "support": 34.0
+      },
+      "accuracy": 0.5909090909090909,
+      "macro avg": {
+        "precision": 0.6006493506493507,
+        "recall": 0.581081081081081,
+        "f1-score": 0.5836500887974092,
+        "support": 132.0
+      },
+      "weighted avg": {
+        "precision": 0.6042817788272334,
+        "recall": 0.5909090909090909,
+        "f1-score": 0.5899150824775936,
+        "support": 132.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        4,
+        6,
+        2
+      ],
+      [
+        1,
+        26,
+        5,
+        5
+      ],
+      [
+        5,
+        8,
+        23,
+        1
+      ],
+      [
+        4,
+        12,
+        1,
+        17
+      ]
+    ]
+  }
+}

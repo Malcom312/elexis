@@ -1,0 +1,20 @@
+{
+  "n": 132,
+  "split": "kids_test",
+  "model": "reports/modelo.tflite (cuantizado, TTA brillo 1.0/1.12/0.92)",
+  "ia_accuracy": 0.6363636363636364,
+  "mixed_auto_accuracy": 0.7127659574468085,
+  "mixed_strict_accuracy": 0.5075757575757576,
+  "mixed_coverage": 0.7121212121212122,
+  "manual_rate": 0.2878787878787879,
+  "manual_count": 38,
+  "correct_auto": 67,
+  "thresholds": {
+    "min_conf": 0.5,
+    "min_margin": 0.02,
+    "calibrated_on": "kids_val"
+  },
+  "keras_tta_ia_accuracy": 0.6515151515151515,
+  "keras_tta_mixed_auto_accuracy": 0.71,
+  "note": "Meta: IA ≥62% y mixto automático ≥70%. MANUAL no cuenta como acierto estricto. La métrica principal de mixto es mixed_auto_accuracy (solo predicciones automáticas)."
+}

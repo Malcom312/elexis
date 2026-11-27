@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "691512448951",
+    "project_id": "e-lexis-b2745-b10ef",
+    "storage_bucket": "e-lexis-b2745-b10ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691512448951:android:8280b4eae82d0c81edba32",
+        "android_client_info": {
+          "package_name": "com.example.elexis"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691512448951-udqfqag05a2cl3b40kdrqtter5hhhpsm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.elexis",
+            "certificate_hash": "d832c000762fceefb17535ef6f80d24b53e66760"
+          }
+        },
+        {
+          "client_id": "691512448951-5ba70ep6v5246sgp2q0bch571l75vau5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5Q2pb2rXfiBSxXog6iUx-d3uj9YYBlo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691512448951-5ba70ep6v5246sgp2q0bch571l75vau5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

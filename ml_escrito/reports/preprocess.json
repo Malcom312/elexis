@@ -1,0 +1,8 @@
+{
+  "mode": "stretch_rgb",
+  "size": 224,
+  "scale": "/255",
+  "tta": [1.0, 1.12, 0.92],
+  "auto_min_conf": 0.5,
+  "auto_min_margin": 0.02
+}

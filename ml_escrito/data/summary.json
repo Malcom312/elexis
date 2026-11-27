@@ -1,0 +1,40 @@
+{
+  "heif_support": true,
+  "total_converted": 758,
+  "word": 167,
+  "nino": 591,
+  "train_total": 537,
+  "train_word": 167,
+  "train_kids": 370,
+  "val_kids": 89,
+  "test_kids": 132,
+  "by_label_total": {
+    "OMISION": 166,
+    "CONTAMINACION": 227,
+    "DISGREGACION": 212,
+    "SOLDADURA": 153
+  },
+  "by_label_nino": {
+    "OMISION": 107,
+    "CONTAMINACION": 167,
+    "DISGREGACION": 164,
+    "SOLDADURA": 153
+  },
+  "by_label_word": {
+    "OMISION": 59,
+    "CONTAMINACION": 60,
+    "DISGREGACION": 48
+  },
+  "labels": [
+    "OMISION",
+    "CONTAMINACION",
+    "DISGREGACION",
+    "SOLDADURA"
+  ],
+  "paths": {
+    "splits": "c:\\Users\\Asus TUF\\Desktop\\PginasProgramacion\\Elexis\\ml_escrito\\data\\splits",
+    "phases": "c:\\Users\\Asus TUF\\Desktop\\PginasProgramacion\\Elexis\\ml_escrito\\data\\phases",
+    "labels": "c:\\Users\\Asus TUF\\Desktop\\PginasProgramacion\\Elexis\\ml_escrito\\data\\labels.txt",
+    "manifest": "c:\\Users\\Asus TUF\\Desktop\\PginasProgramacion\\Elexis\\ml_escrito\\data\\manifest.csv"
+  }
+}

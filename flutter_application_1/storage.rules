@@ -1,0 +1,34 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAppAdmin() {
+      return signedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email.lower() in [
+          'amgellopes420@gmail.com',
+          'admin@elexis.local'
+        ];
+    }
+
+    // Foto del cuaderno: solo el docente que la subió, o la administración.
+    match /diagnosticos/{studentKey}/{fileName} {
+      allow read: if signedIn()
+        && (resource.metadata.teacherUid == request.auth.uid || isAppAdmin());
+      allow create: if signedIn()
+        && request.resource.metadata.teacherUid == request.auth.uid
+        && request.resource.size < 8 * 1024 * 1024
+        && request.resource.contentType.matches('image/.*');
+      allow update: if false;
+      allow delete: if signedIn()
+        && (resource.metadata.teacherUid == request.auth.uid || isAppAdmin());
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

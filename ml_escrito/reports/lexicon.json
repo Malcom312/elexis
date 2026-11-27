@@ -1,0 +1,309 @@
+{
+  "palabras": [
+    "adios",
+    "agua",
+    "al",
+    "alto",
+    "amiga",
+    "amigo",
+    "ano",
+    "arbol",
+    "auto",
+    "avion",
+    "azul",
+    "bajo",
+    "barro",
+    "bien",
+    "boca",
+    "bola",
+    "caja",
+    "cama",
+    "carro",
+    "casa",
+    "chico",
+    "clase",
+    "cuento",
+    "dado",
+    "del",
+    "dia",
+    "dos",
+    "el",
+    "escuela",
+    "flor",
+    "frase",
+    "fresa",
+    "fuego",
+    "gato",
+    "grande",
+    "hermana",
+    "hermano",
+    "hielo",
+    "hola",
+    "hora",
+    "huevo",
+    "jarro",
+    "jugo",
+    "la",
+    "lapiz",
+    "leche",
+    "letra",
+    "libro",
+    "lima",
+    "lluvia",
+    "loro",
+    "luna",
+    "mal",
+    "mama",
+    "mano",
+    "mar",
+    "mes",
+    "mesa",
+    "mi",
+    "nina",
+    "nino",
+    "no",
+    "noche",
+    "nube",
+    "ojo",
+    "oso",
+    "palabra",
+    "pan",
+    "papa",
+    "pato",
+    "pelo",
+    "pera",
+    "perro",
+    "pez",
+    "pie",
+    "plato",
+    "profe",
+    "puerta",
+    "queso",
+    "rana",
+    "rojo",
+    "semana",
+    "si",
+    "silla",
+    "soda",
+    "sol",
+    "taza",
+    "tren",
+    "tres",
+    "tu",
+    "uno",
+    "uva",
+    "vaca",
+    "vaso",
+    "ventana",
+    "verde",
+    "yo"
+  ],
+  "frases": [
+    "a el",
+    "ca rr",
+    "car ro",
+    "cd sd",
+    "de el",
+    "el agua",
+    "el gato",
+    "el libro",
+    "el mar",
+    "el perro",
+    "el sol",
+    "ga to",
+    "la casa",
+    "la escuela",
+    "la flor",
+    "la luna",
+    "la mesa",
+    "li bra",
+    "lib re",
+    "lu na",
+    "ma na",
+    "mg sd",
+    "mi amigo",
+    "mi mama",
+    "mi papa",
+    "mm g",
+    "mme sd",
+    "mul be",
+    "n iba",
+    "n ube",
+    "ni ba",
+    "nmu be",
+    "nu be",
+    "oma rr",
+    "pa to",
+    "pe rro",
+    "si lla",
+    "sil la",
+    "ssi lla",
+    "ta fa",
+    "un gato",
+    "una casa"
+  ],
+  "ocr_samples": [
+    [
+      "perro",
+      4
+    ],
+    [
+      "taza",
+      3
+    ],
+    [
+      "libra",
+      3
+    ],
+    [
+      "luna",
+      3
+    ],
+    [
+      "caro",
+      3
+    ],
+    [
+      "flor",
+      3
+    ],
+    [
+      "cada",
+      2
+    ],
+    [
+      "cara",
+      2
+    ],
+    [
+      "casa",
+      2
+    ],
+    [
+      "pata",
+      2
+    ],
+    [
+      "cas",
+      2
+    ],
+    [
+      "silla",
+      2
+    ],
+    [
+      "sl",
+      2
+    ],
+    [
+      "paato",
+      1
+    ],
+    [
+      "tlaza",
+      1
+    ],
+    [
+      "librre",
+      1
+    ],
+    [
+      "ssi lla",
+      1
+    ],
+    [
+      "nubee",
+      1
+    ],
+    [
+      "mme",
+      1
+    ],
+    [
+      "mul be",
+      1
+    ],
+    [
+      "siilla",
+      1
+    ],
+    [
+      "fllor",
+      1
+    ],
+    [
+      "ggata",
+      1
+    ],
+    [
+      "gol",
+      1
+    ],
+    [
+      "tazaa",
+      1
+    ],
+    [
+      "lunaa",
+      1
+    ],
+    [
+      "mmana",
+      1
+    ],
+    [
+      "nmu be",
+      1
+    ],
+    [
+      "ppata",
+      1
+    ],
+    [
+      "niiba",
+      1
+    ],
+    [
+      "esol",
+      1
+    ],
+    [
+      "perroo",
+      1
+    ],
+    [
+      "meesa",
+      1
+    ],
+    [
+      "niba",
+      1
+    ],
+    [
+      "libroo",
+      1
+    ],
+    [
+      "oma",
+      1
+    ],
+    [
+      "pperra",
+      1
+    ],
+    [
+      "gatta",
+      1
+    ],
+    [
+      "taaza",
+      1
+    ],
+    [
+      "peerro",
+      1
+    ]
+  ],
+  "n_scanned": 167,
+  "note": "Sin pytesseract, se usa solo BASE_VOCAB ampliado."
+}

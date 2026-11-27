@@ -1,0 +1,11 @@
+{
+  "status": "unavailable",
+  "palabras": [],
+  "frases": [],
+  "errors": [
+    "http://grupoweb.upf.es/WRG/resources/DysWebxia/DysList_resource.csv.gz: <urlopen error [Errno 11001] getaddrinfo failed>",
+    "https://grupoweb.upf.es/WRG/resources/DysWebxia/DysList_resource.csv.gz: <urlopen error [Errno 11001] getaddrinfo failed>",
+    "https://www.luzrello.com/dyslist.html: <urlopen error [Errno 11001] getaddrinfo failed>"
+  ],
+  "note": "La URL oficial no responde. No se inventan pares."
+}

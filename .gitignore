@@ -1,0 +1,21 @@
+# Compilados y caché
+**/__pycache__/
+**/*.pyc
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Pesos de entrenamiento. El modelo de la app es
+# flutter_application_1/assets/model/modelo.tflite
+ml_escrito/**/*.keras
+
+# Fotos de cuadernos. Se quedan en el equipo, no en el repositorio.
+ml_escrito/data/converted/
+ml_escrito/data/phases/
+ml_escrito/data/splits/
+
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store

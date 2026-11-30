@@ -19,3 +19,11 @@ ml_escrito/data/splits/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Claves e identificadores de Firebase. Quedan en el equipo.
+# En un clon, copia los archivos .example y pon los valores de la consola.
+flutter_application_1/lib/firebase_options.dart
+flutter_application_1/android/app/google-services.json
+flutter_application_1/ios/Runner/GoogleService-Info.plist
+flutter_application_1/.firebaserc
+flutter_application_1/public/*.apk

@@ -2,7 +2,8 @@ import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
 import 'package:flutter/foundation.dart'
     show TargetPlatform, defaultTargetPlatform, kIsWeb;
 
-/// Opciones generadas a partir de `google-services.json` / `GoogleService-Info.plist`.
+/// Copia este archivo a `firebase_options.dart` y reemplaza los valores
+/// con los de la consola de Firebase. Ese archivo no se sube al repositorio.
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
@@ -19,21 +20,20 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyD5Q2pb2rXfiBSxXog6iUx-d3uj9YYBlo8',
-    appId: '1:691512448951:android:8280b4eae82d0c81edba32',
-    messagingSenderId: '691512448951',
-    projectId: 'e-lexis-b2745-b10ef',
-    storageBucket: 'e-lexis-b2745-b10ef.firebasestorage.app',
+    apiKey: 'TU_API_KEY_ANDROID',
+    appId: 'TU_APP_ID_ANDROID',
+    messagingSenderId: 'TU_SENDER_ID',
+    projectId: 'TU_PROJECT_ID',
+    storageBucket: 'TU_STORAGE_BUCKET',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA0WDLG52mXdqr9blLzFWxqVq3EO62Tb6M',
-    appId: '1:691512448951:ios:bc29e5d03f5cf4efedba32',
-    messagingSenderId: '691512448951',
-    projectId: 'e-lexis-b2745-b10ef',
-    storageBucket: 'e-lexis-b2745-b10ef.firebasestorage.app',
+    apiKey: 'TU_API_KEY_IOS',
+    appId: 'TU_APP_ID_IOS',
+    messagingSenderId: 'TU_SENDER_ID',
+    projectId: 'TU_PROJECT_ID',
+    storageBucket: 'TU_STORAGE_BUCKET',
     iosBundleId: 'com.example.flutterApplication1',
-    iosClientId:
-        '691512448951-jb923vqfoun9vtfmiv9s3k60uju3lrmf.apps.googleusercontent.com',
+    iosClientId: 'TU_IOS_CLIENT_ID.apps.googleusercontent.com',
   );
 }
